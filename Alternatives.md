@@ -1,1 +1,2 @@
 - https://github.com/hexthedev/OpenAi-Api-Unity
+- https://github.com/srcnalt/OpenAI-Unity
