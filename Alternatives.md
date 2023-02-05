@@ -1,2 +1,3 @@
+- https://github.com/RageAgainstThePixel/com.openai.unity
 - https://github.com/hexthedev/OpenAi-Api-Unity
 - https://github.com/srcnalt/OpenAI-Unity
